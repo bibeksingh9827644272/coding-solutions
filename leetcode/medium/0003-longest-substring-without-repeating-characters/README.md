@@ -48,9 +48,9 @@ Notice that the answer must be a substring, "pwke" is a subsequence and not a su
 ## Solution
 
 **Language:** Python  
-**Runtime:** 0 ms  
-**Memory:** 19.3 MB  
-**Submitted:** 2026-11-29T05:26:39.134Z  
+**Runtime:** 214 ms (beats 51.31%)  
+**Memory:** 19.8 MB (beats 87.40%)  
+**Submitted:** 2026-11-29T05:26:44.123Z  
 
 ```py
 class Solution:
