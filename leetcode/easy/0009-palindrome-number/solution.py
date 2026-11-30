@@ -1,15 +1,15 @@
 
 class Solution:
-    def isPalindrome(self, x: int) -> bool:
-        if x < 0:
+    def isPalindrome(self, a: int) -> bool:
+        if a < 0:
             return False
 
-        original = x
+        original = a
         reverse = 0
 
-        while x > 0:
-            digit = x % 10
+        while a > 0:
+            digit = a % 10
             reverse = reverse * 10 + digit
-            x //= 10
+            a //= 10
 
         return original == reverse
