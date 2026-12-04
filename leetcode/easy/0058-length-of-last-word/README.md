@@ -50,9 +50,9 @@ Explanation: The last word is "joyboy" with length 6.
 ## Solution
 
 **Language:** Python  
-**Runtime:** 0 ms  
-**Memory:** 19.2 MB  
-**Submitted:** 2026-12-04T17:20:55.800Z  
+**Runtime:** 0 ms (beats 100.00%)  
+**Memory:** 19.1 MB (beats 84.59%)  
+**Submitted:** 2026-12-04T17:21:00.428Z  
 
 ```py
 
