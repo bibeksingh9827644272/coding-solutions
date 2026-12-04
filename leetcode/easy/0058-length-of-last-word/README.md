@@ -50,23 +50,16 @@ Explanation: The last word is "joyboy" with length 6.
 ## Solution
 
 **Language:** Python  
-**Runtime:** 1 ms (beats 9.21%)  
-**Memory:** 19.2 MB (beats 29.06%)  
-**Submitted:** 2026-12-04T17:20:34.191Z  
+**Runtime:** 0 ms  
+**Memory:** 19.2 MB  
+**Submitted:** 2026-12-04T17:20:55.800Z  
 
 ```py
 
 class Solution:
     def lengthOfLastWord(self, s: str) -> int:
-        count = 0
-
-        for i in range(len(s) - 1, -1, -1):
-            if s[i] != ' ':
-                count += 1
-            elif count > 0:
-                break
-
-        return count
+        words = s.split()
+        return len(words[-1])
 
 ```
 
