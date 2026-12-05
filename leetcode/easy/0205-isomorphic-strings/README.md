@@ -54,9 +54,9 @@ The strings `s` and `t` can not be made identical as `'1'` needs to be mapped to
 ## Solution
 
 **Language:** Python  
-**Runtime:** 8 ms (beats 12.61%)  
-**Memory:** 19.3 MB (beats 48.28%)  
-**Submitted:** 2026-12-05T16:06:20.424Z  
+**Runtime:** 6 ms (beats 35.32%)  
+**Memory:** 19.2 MB (beats 76.08%)  
+**Submitted:** 2026-12-05T16:08:11.052Z  
 
 ```py
 
