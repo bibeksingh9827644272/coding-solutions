@@ -50,9 +50,9 @@ Since an empty string reads the same forward and backward, it is a palindrome.
 ## Solution
 
 **Language:** Python  
-**Runtime:** 11 ms (beats 25.13%)  
-**Memory:** 23.3 MB (beats 13.89%)  
-**Submitted:** 2026-12-05T16:05:34.332Z  
+**Runtime:** 11 ms (beats 24.44%)  
+**Memory:** 23.3 MB (beats 14.17%)  
+**Submitted:** 2026-12-10T09:04:27.138Z  
 
 ```py
 class Solution:
